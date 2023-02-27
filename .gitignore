@@ -1,0 +1,7 @@
+my_hunter
+*.o
+*.a
+*.gcda
+*.gcno
+unit_tests
+.DS_Store
